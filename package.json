@@ -1,0 +1,10 @@
+{
+  "name": "odin-static",
+  "private": true,
+  "scripts": {
+    "build": "node prepare-runtime.cjs"
+  },
+  "dependencies": {
+    "pyodide": "0.27.7"
+  }
+}

@@ -1,0 +1,4 @@
+Pyodide v0.27.7 is distributed under the Mozilla Public License 2.0 (LICENSE).
+Source and build instructions: https://github.com/pyodide/pyodide/tree/0.27.7
+This distribution includes unmodified runtime files from npm package pyodide@0.27.7.
+CPython 3.12.7 license and notices: CPython-LICENSE.
